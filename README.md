@@ -15,7 +15,7 @@ BoneScanner is a Python-based AI application designed to identify human skeletal
 
 - **Programming Language:** Python
 - **AI/ML Framework:** MediaPipe
-- **Computer Vision:** OpenCV (if used in implementation)
+- **Computer Vision:** OpenCV 
 - **Model:** MediaPipe Holistic Landmarker
 - **Development Environment:** Visual Studio Code
 
